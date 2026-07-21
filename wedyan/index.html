@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الكتاب</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#2c3e50">
+</head>
+<body>
+
+    <header>
+        <h1>📚 معرض الكتاب الإلكتروني</h1>
+        <p>تطبيق ويب تقدمي (PWA) بسيط - فرونت إند فقط</p>
+    </header>
+
+    <main class="books-container">
+        <div class="book-card">
+            <div class="book-image">📖</div>
+            <div class="book-info">
+                <h3>كتاب تعلم JavaScript</h3>
+                <p class="price">50 $</p>
+                <button class="add-btn" onclick="alert('تمت الإضافة بنجاح! (Demo)')">إضافة</button>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <div class="book-image">📘</div>
+            <div class="book-info">
+                <h3>أساسيات الويب HTML & CSS</h3>
+                <p class="price">40 $</p>
+                <button class="add-btn" onclick="alert('تمت الإضافة بنجاح! (Demo)')">إضافة</button>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <div class="book-image">📙</div>
+            <div class="book-info">
+                <h3>بناء تطبيقات PWA</h3>
+                <p class="price">65 $</p>
+                <button class="add-btn" onclick="alert('تمت الإضافة بنجاح! (Demo)')">إضافة</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('تم تسجيل الـ Service Worker بنجاح!', reg))
+                    .catch(err => console.log('فشل تسجيل الـ Service Worker:', err));
+            });
+        }
+    </script>
+</body>
+</html>

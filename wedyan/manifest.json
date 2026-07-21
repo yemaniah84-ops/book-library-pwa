@@ -1,0 +1,17 @@
+{
+  "short_name": "المعرض",
+  "name": "تطبيق معرض الكتاب الإلكتروني",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2232/2232688.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#2c3e50",
+  "theme-color": "#2c3e50",
+  "display": "standalone",
+  "orientation": "portrait"
+}
